@@ -1,0 +1,29 @@
+{
+ "format": 1,
+ "platform": "android",
+ "channel": "stable",
+ "date": "2026-12-18",
+ "apk": {
+  "ver": "1.0.0",
+  "code": 1,
+  "url": "https://github.com/Soi2525/vexa-update-test/releases/download/t/none.apk",
+  "size": 1,
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+ },
+ "logic": {
+  "ver": "1.0.0.4",
+  "engine": 1,
+  "url": "https://raw.githubusercontent.com/Soi2525/vexa-update-test/main/logic/logic-1.0.0.4.zip",
+  "size": 201377,
+  "sha256": "643b4cc17670246f5b2dc8e963df1592bd8cf2be839969033625ded87432f4eb"
+ },
+ "notes": {
+  "ru": "Проверка обновления (тест).",
+  "en": "Update check (test).",
+  "uk": "Перевірка оновлення (тест).",
+  "zh": "更新检查（测试）。",
+  "ar": "فحص التحديث (اختبار)."
+ },
+ "reports": "https://vexa-reports.soi252502.workers.dev/report",
+ "sig": "cbf703360a8da9ed1120c4b93c452e45c58d57e65f88270d7e49d3f4e5644696eff034380b39b22f63746c2fa5d8eee6ba4bfe847965c667b7d27fede304cf08"
+}

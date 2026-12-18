@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "platform": "android",
+ "channel": "stable",
+ "date": "2026-12-18",
+ "apk": {
+  "ver": "1.0.1",
+  "code": 71,
+  "url": "https://github.com/Soi2525/vexa-update-test/releases/download/t/VexaPy-test-71.apk",
+  "size": 102629791,
+  "sha256": "f43195b0cd5a9438263598bee54e50935afe7763efbcfb7c12494e01a6076aa5"
+ },
+ "logic": null,
+ "notes": {
+  "ru": "Проверка обновления (тест).",
+  "en": "Update check (test).",
+  "uk": "Перевірка оновлення (тест).",
+  "zh": "更新检查（测试）。",
+  "ar": "فحص التحديث (اختبار)."
+ },
+ "reports": "https://vexa-reports.soi252502.workers.dev/report",
+ "sig": "0b6a28c76e15d77d6b5d1074780bdc747b5214cd07cd9a8f3955fa4e77a6ffabf42b53bf17003e483ed8731212c7d278cb59c9d74bd88c5a531153b505aae70c"
+}
